@@ -1,0 +1,14 @@
+streamlit
+requests
+arxiv
+faiss-cpu
+numpy
+pandas
+scikit-learn
+sentence-transformers
+transformers
+torch
+torchvision
+groq
+python-dotenv
+httpx
