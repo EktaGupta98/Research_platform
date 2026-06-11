@@ -3,6 +3,10 @@
 AI-powered Research Intelligence Platform that automatically retrieves research papers, performs semantic search, identifies research trends, extracts key topics, computes novelty scores, and generates structured research gap analysis using NLP, Information Retrieval, and Large Language Models.
 
 ---
+## Live Demo
+https://researchplatform-j9aayg5gbcxwcdrzcf9vmr.streamlit.app/
+
+---
 
 ## 🚀 Features
 
